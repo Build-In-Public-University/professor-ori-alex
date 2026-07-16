@@ -1,0 +1,35 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Alex",
+  "slug": "alex",
+  "repo": "professor-ori-alex",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 7,
+  "active_days": 2,
+  "first_seen": "2026-07-01T13:32:26.027000+00:00",
+  "last_seen": "2026-07-02T17:25:49.202000+00:00",
+  "top_channels": [
+    {
+      "channel": "general",
+      "messages": 6
+    },
+    {
+      "channel": "✡️⛩️samsenchal-log",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "sasenchal",
+      "count": 1
+    },
+    {
+      "handle": "Benjamin Isaac",
+      "count": 1
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/alex?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.539856+00:00"
+}
